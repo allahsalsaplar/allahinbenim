@@ -1,0 +1,11 @@
+name: SSHX 6-Hour Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  sshx:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run SSHX for 6 hours
+        run: timeout 6h curl -sSf https://sshx.io/get | sh -s run
